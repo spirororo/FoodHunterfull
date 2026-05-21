@@ -16,3 +16,4 @@ class FoodApp : Application(), Configuration.Provider {
             .setWorkerFactory(workerFactory)
             .build()
 }
+// PR fix v2
